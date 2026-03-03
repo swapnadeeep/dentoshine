@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>About DentoShine - Modern Aesthetic Dentistry in Guwahati</title>
+    <meta name="description"
+        content="Learn about DentoShine Dental Clinic - 15+ years of expert aesthetic and orthodontic care in Guwahati with advanced technology and compassionate care.">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#0D9488",
+                        secondary: "#0891B2",
+                        "background-light": "#F8FAFC",
+                        "background-dark": "#0F172A",
+                    },
+                    fontFamily: {
+                        display: ["Playfair Display", "serif"],
+                        sans: ["Plus Jakarta Sans", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(13, 148, 136, 0.1) 0%, rgba(255, 255, 255, 0) 100%);
+        }
+
+        .dark .hero-gradient {
+            background: linear-gradient(135deg, rgba(13, 148, 136, 0.05) 0%, rgba(15, 23, 42, 0) 100%);
+        }
+
+        .glass-effect {
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.8);
+        }
+
+        .dark .glass-effect {
+            background: rgba(15, 23, 42, 0.8);
+        }
+
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .mobile-menu.open {
+            transform: translateX(0);
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-700 dark:text-slate-300 font-sans selection:bg-primary selection:text-white">
+
+    <!-- Navigation -->
+    <nav id="main-nav"
+        class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                        <span class="material-icons-outlined text-white">health_and_safety</span>
+                    </div>
+                    <span class="font-display text-2xl font-bold text-slate-900 dark:text-white">DentoShine</span>
+                </a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a class="hover:text-primary transition-colors" href="index.html">Home</a>
+                    <a class="hover:text-primary transition-colors" href="services.html">Services</a>
+                    <a class="text-primary font-medium" href="about.html">About</a>
+                    <a class="hover:text-primary transition-colors" href="contact.html">Contact</a>
+                    <a class="bg-primary text-white px-6 py-2.5 rounded-full font-medium hover:bg-teal-700 transition-all shadow-lg shadow-primary/20"
+                        href="contact.html">Book Appointment</a>
+                </div>
+                <button class="md:hidden" onclick="toggleMobileMenu()">
+                    <span class="material-icons-outlined text-3xl">menu</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu (outside nav to avoid backdrop-filter stacking context issues) -->
+    <div id="mobile-overlay" class="fixed inset-0 bg-black/40 z-[998] hidden" onclick="toggleMobileMenu()"></div>
+    <div id="mobile-menu"
+        class="mobile-menu fixed inset-y-0 right-0 w-72 bg-white dark:bg-slate-900 shadow-2xl z-[999] p-8 flex flex-col">
+        <button class="self-end mb-8" onclick="toggleMobileMenu()">
+            <span class="material-icons-outlined text-3xl">close</span>
+        </button>
+        <div class="flex flex-col space-y-6 text-lg font-medium">
+            <a class="hover:text-primary transition-colors" href="index.html">Home</a>
+            <a class="hover:text-primary transition-colors" href="services.html">Services</a>
+            <a class="text-primary font-semibold" href="about.html">About</a>
+            <a class="hover:text-primary transition-colors" href="contact.html">Contact</a>
+            <a href="contact.html"
+                class="bg-primary text-white px-6 py-3 rounded-full font-semibold text-center mt-4">Book
+                Appointment</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative py-20 overflow-hidden hero-gradient">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <span
+                        class="inline-block px-4 py-1.5 mb-6 text-sm font-semibold tracking-wider text-primary uppercase bg-teal-50 dark:bg-teal-900/30 rounded-full">
+                        Expert Care in Guwahati
+                    </span>
+                    <h1
+                        class="font-display text-5xl md:text-6xl font-bold text-slate-900 dark:text-white leading-tight mb-6">
+                        Crafting Healthy Smiles with <span class="text-primary italic">Artistic Precision</span>
+                    </h1>
+                    <p class="text-lg text-slate-600 dark:text-slate-400 mb-8 max-w-xl leading-relaxed">
+                        At DentoShine, we believe dentistry is the perfect blend of science and art. Our clinic is
+                        designed to provide a serene environment where advanced technology meets compassionate care.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center gap-2">
+                            <span class="material-icons-outlined text-primary">verified</span>
+                            <span class="font-medium">15+ Years Experience</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="material-icons-outlined text-primary">star</span>
+                            <span class="font-medium">5.0 Patient Rating</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative fade-in">
+                    <div
+                        class="rounded-2xl overflow-hidden shadow-2xl transform rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <img alt="Modern dental clinic interior with state-of-the-art equipment"
+                            class="w-full h-[500px] object-cover"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBB5SC9w1dp4iTirU69yTRuc-rr0JdK26L1Rs5v-1-qPo9SUJ-oKoyiTEXVW4YwW54xHh6Iw_vAfW_UL89Ss1yUBqU4yx4tIL86MOw7blFSDXyrZAn_tpey4nCkCtgwaty5gmyOstoDBF8gaZsznhvGEGQWadXde__xRJlmLW8ufOP-_JV3NQQukV33AfndrmG3-KvmtkaRVog92ypveIUj2LHy5BYqfWJ6UO2anADbzUXlIpL7WNGxT3VeDAMI4s4WGH0sEHc2IQ" />
+                    </div>
+                    <div
+                        class="absolute -bottom-6 -left-6 bg-white dark:bg-slate-800 p-6 rounded-xl shadow-xl hidden md:block">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-primary/10 p-3 rounded-lg">
+                                <span class="material-icons-outlined text-primary text-3xl">biotech</span>
+                            </div>
+                            <div>
+                                <p class="text-xs uppercase tracking-wider font-bold text-slate-400">Advanced Tech</p>
+                                <p class="text-slate-900 dark:text-white font-semibold">Digital Imaging &amp; 3D
+                                    Scanning</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="py-24 bg-white dark:bg-slate-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 fade-in">
+                <h2 class="font-display text-4xl font-bold text-slate-900 dark:text-white mb-6">Our Philosophy</h2>
+                <p class="text-slate-600 dark:text-slate-400 text-lg">
+                    We treat people, not just teeth. Our approach is centered around patient comfort, transparency, and
+                    achieving the most natural-looking results through minimally invasive techniques.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div
+                    class="fade-in p-8 rounded-2xl border border-slate-100 dark:border-slate-800 hover:border-primary/30 transition-colors bg-white dark:bg-slate-800/50 group">
+                    <span
+                        class="material-icons-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform inline-block">spa</span>
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Comfort First</h3>
+                    <p class="text-slate-600 dark:text-slate-400">Anxiety-free environment with ergonomic seating and a
+                        calming aesthetic to ensure your visit is stress-free.</p>
+                </div>
+                <div
+                    class="fade-in p-8 rounded-2xl border border-slate-100 dark:border-slate-800 hover:border-primary/30 transition-colors bg-white dark:bg-slate-800/50 group">
+                    <span
+                        class="material-icons-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform inline-block">precision_manufacturing</span>
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Modern Facilities</h3>
+                    <p class="text-slate-600 dark:text-slate-400">Equipped with the latest dental chairs, laser
+                        technology, and digital sterilization protocols for your safety.</p>
+                </div>
+                <div
+                    class="fade-in p-8 rounded-2xl border border-slate-100 dark:border-slate-800 hover:border-primary/30 transition-colors bg-white dark:bg-slate-800/50 group">
+                    <span
+                        class="material-icons-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform inline-block">favorite</span>
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Holistic Care</h3>
+                    <p class="text-slate-600 dark:text-slate-400">Focusing on long-term oral health education rather
+                        than just quick fixes, building a foundation for lifetime smiles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctor / Specialist Section -->
+    <section class="py-24 bg-background-light dark:bg-background-dark overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                class="fade-in bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-xl overflow-hidden">
+                <div class="grid md:grid-cols-2">
+                    <div class="relative min-h-[400px]">
+                        <img alt="Dr. Lead Dentist at DentoShine"
+                            class="absolute inset-0 w-full h-full object-cover object-top"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCDtKFgusPTZS-ETCqEoQd2wd-lacr27hpk0O7PqrJb_kgaM39DzG2avD2ocetU1MyBM4xIeGQgqtqx7Wq11No4E4JAQnf_2tRIBqdFHYdv25xF9PpWwzStAtAHhk_nupTkQ-2BBJa06PttR1V__iu7vlLVdmHN-6MeoAGnQouT5xFJe79gL2-NH8W8lgMAOv9xYUO-u3HTXPlUPkpVi7vvJpEtKiB2jBS_qkEdbSp_sNWja2ZiYJJX35ppFMHzf1myTRVFC92kQ" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8 md:hidden">
+                            <div class="text-white">
+                                <h3 class="text-2xl font-bold">Dr. DentoShine Specialist</h3>
+                                <p class="text-teal-300">BDS, MDS - Aesthetic &amp; Orthodontics</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8 md:p-16 flex flex-col justify-center">
+                        <span class="text-primary font-semibold uppercase tracking-widest text-sm mb-4">The Lead
+                            Specialist</span>
+                        <h2 class="font-display text-4xl font-bold text-slate-900 dark:text-white mb-6">Expertise You
+                            Can Trust</h2>
+                        <div class="space-y-6 text-slate-600 dark:text-slate-400">
+                            <p>
+                                With over 15 years of clinical excellence, our lead specialist is a pioneer in aesthetic
+                                and orthodontic dentistry in the Northeast region. Having treated over 10,000+ happy
+                                smiles, their approach combines clinical rigor with an artistic touch.
+                            </p>
+                            <div class="grid grid-cols-2 gap-4 pt-4">
+                                <div class="bg-slate-50 dark:bg-slate-800/50 p-4 rounded-lg">
+                                    <p class="text-slate-900 dark:text-white font-bold text-lg">MDS</p>
+                                    <p class="text-sm">Orthodontics</p>
+                                </div>
+                                <div class="bg-slate-50 dark:bg-slate-800/50 p-4 rounded-lg">
+                                    <p class="text-slate-900 dark:text-white font-bold text-lg">Fellow</p>
+                                    <p class="text-sm">Aesthetic Dentistry</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-6 pt-6">
+                                <div class="flex flex-col">
+                                    <span class="text-2xl font-bold text-slate-900 dark:text-white">1300+</span>
+                                    <span class="text-sm">Verified Reviews</span>
+                                </div>
+                                <div class="h-10 w-px bg-slate-200 dark:bg-slate-700"></div>
+                                <div class="flex flex-col">
+                                    <span class="text-2xl font-bold text-slate-900 dark:text-white">99%</span>
+                                    <span class="text-sm">Success Rate</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-24 bg-white dark:bg-slate-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 fade-in">
+                <div class="max-w-xl">
+                    <h2 class="font-display text-4xl font-bold text-slate-900 dark:text-white mb-4">A Look Inside</h2>
+                    <p class="text-slate-600 dark:text-slate-400">Explore our modern aesthetic facility in Guwahati,
+                        designed for your comfort and hygiene.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="fade-in md:col-span-2 md:row-span-2 rounded-2xl overflow-hidden group">
+                    <img alt="Main Consultation Room"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGOLIyqK1umREBn6-RCO8XOPKrFBO_R6olEolCSmL24PBpeigUjdg9u1TE5O_X4dNF5wTecOJwkOP3We2lbpPsjyhzjcqe-MZxnRpur4ayhqaZEepIUeFEa0PTBvPAcFrW03w28rTJuy9aOTH83N0OrdXFN1nmFgNSXOM5q_fGXZ7252EZgPjJB12mzVAEU608UEu6DrxXMtKpA-_DsoH7ORIo1o-m0y2WBCBGMRv3C40QAAAuogl_FdiH-9lyKVLfduCyVHo7tA" />
+                </div>
+                <div class="fade-in rounded-2xl overflow-hidden h-64 group">
+                    <img alt="Sterilization Zone"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHIjOYTVFELv1Ds-27LqXDAJBKi-DzVR3aRQ-oxsV3O-YM83KnlWCPj-Y0dw4hJNViS6228e9QZp3AJkOQEpVN5UY4Nqe1OMkulNU-F6bsxtJCaHtde5wL9J3vQQHDk5OxyJ3td_N_ArrQ85wyDi0-ONpCsJPU_8XrDo8ih-RaYisYwXOs0XVKLPjNLC63T-lOXg8JQdYygWNjRybXh2vmW0KfkCAwiAjC0ZMGlp8DvSX3uA1EQ6OtZwA4RrjijMsjV0Lad1YAYw" />
+                </div>
+                <div class="fade-in rounded-2xl overflow-hidden h-64 group">
+                    <img alt="Comfortable Waiting Area"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaddrtN-AtJdU92aAA4cnH3JNCkBiLVcfe_dgMnqsQDklEYcslWXyU2R8pY57fPeX3g5B65twtWsgv_ys9-3YOzanGdTEYa9W4EM-P3L0FjpApQukF4SntLHfJZjkLHDOhpJRWYuyfoU4E5PmpiZiYowVeAoVEPFMwa_gCHamUmZcoDGBhSOw66LM4IJLKt3ROIsp6RE2NiuBXSngjNC4aoUG-VEMOyUzXARr_8wqmjnhn6tWu43ixpWBlX-SGG1gOW4A4a5T1zQ" />
+                </div>
+                <div class="fade-in md:col-span-2 rounded-2xl overflow-hidden h-64 group">
+                    <img alt="Advanced Imaging Center"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-GC31xudssv76i-8k1szve8tkpvrZNp5wwqaSNNJW0WLYctmTeTXvQvUtk58X72CJW7-9Pi06_4kjdXrhkEeFV9my9v1pThBnBAbBDZ30hiCoxsBd27PLMFC55ONFiBoCkH-ydMZuah4FF-NyPX4WKCXa_l8tPacUjRR3CWNLXX84uw1BmCo2ReK8jVbUZXZAplLXLxEAzVo83s_sQE_c3xnm5TI3CyfpIad2eCnlDt7gHX0gP234TomZ_WUwuBjK4NWufJ6OAA" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 bg-primary opacity-5 dark:opacity-10"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div
+                class="fade-in bg-white dark:bg-slate-900 rounded-3xl p-8 md:p-16 shadow-2xl border border-slate-100 dark:border-slate-800 text-center">
+                <h2 class="font-display text-4xl font-bold text-slate-900 dark:text-white mb-6">Ready to Transform Your
+                    Smile?</h2>
+                <p class="text-slate-600 dark:text-slate-400 mb-10 max-w-2xl mx-auto text-lg leading-relaxed">
+                    Join thousands of happy patients in Guwahati. Book your first consultation today and experience
+                    dental care like never before.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a class="bg-primary text-white px-8 py-4 rounded-full font-bold hover:bg-teal-700 transition-all flex items-center gap-2 shadow-lg shadow-primary/30"
+                        href="tel:+918876417356">
+                        <span class="material-icons-outlined">call</span>
+                        Call Us Today
+                    </a>
+                    <a class="bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white px-8 py-4 rounded-full font-bold hover:bg-slate-200 dark:hover:bg-slate-700 transition-all"
+                        href="contact.html">
+                        Contact Us
+                    </a>
+                </div>
+                <div
+                    class="mt-12 pt-12 border-t border-slate-100 dark:border-slate-800 grid md:grid-cols-3 gap-8 text-left">
+                    <div class="flex items-start gap-3">
+                        <span class="material-icons-outlined text-primary">location_on</span>
+                        <p class="text-sm">Zoo Rd, Borah Market, Sree Nagar, Guwahati, Assam 781005</p>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="material-icons-outlined text-primary">schedule</span>
+                        <p class="text-sm">Mon - Sat: 9:30 AM - 8:30 PM<br />Sunday: By Appointment</p>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="material-icons-outlined text-primary">mail</span>
+                        <p class="text-sm"><a href="mailto:hello@dentoshine.in"
+                                class="hover:text-primary">hello@dentoshine.in</a><br /><a href="tel:+918876417356"
+                                class="hover:text-primary">+91 88764 17356</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-50 dark:bg-slate-950 py-12 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <a href="index.html" class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-primary rounded flex items-center justify-center">
+                        <span class="material-icons-outlined text-white text-sm">health_and_safety</span>
+                    </div>
+                    <span class="font-display text-xl font-bold text-slate-900 dark:text-white">DentoShine</span>
+                </a>
+                <div class="flex gap-6 text-sm">
+                    <a class="hover:text-primary" href="#">Privacy Policy</a>
+                    <a class="hover:text-primary" href="#">Terms of Service</a>
+                    <a class="hover:text-primary" href="#">Medical Disclaimer</a>
+                </div>
+                <p class="text-sm text-slate-500">© 2024 DentoShine Dental Clinic. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Dark Mode Toggle -->
+    <button
+        class="fixed bottom-6 right-6 p-3 bg-white dark:bg-slate-800 rounded-full shadow-2xl border border-slate-200 dark:border-slate-700 z-[100] hover:scale-110 transition"
+        onclick="document.documentElement.classList.toggle('dark'); localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');">
+        <span class="material-icons-outlined block dark:hidden">dark_mode</span>
+        <span class="material-icons-outlined hidden dark:block text-yellow-400">light_mode</span>
+    </button>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const overlay = document.getElementById('mobile-overlay');
+            menu.classList.toggle('open');
+            overlay.classList.toggle('hidden');
+        }
+        if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        }
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) { entry.target.classList.add('visible'); }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+
+</html>
